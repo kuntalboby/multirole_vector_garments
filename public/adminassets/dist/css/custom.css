@@ -1,0 +1,100 @@
+/* Fix alignment and width to match standard Bootstrap form layout */
+.select2-container--default {
+    display: block !important;
+    width: 100% !important;
+}
+
+/* Force Select2 heights to perfectly align with native Bootstrap inputs */
+.select2-container .select2-selection--single {
+    height: 38px !important;
+    /* Standard Bootstrap 4/5 form-control height */
+    border: 1px solid #ced4da !important;
+    border-radius: 0.25rem !important;
+}
+
+/* Re-center the text vertically inside the custom Select2 dropdown */
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: 25px !important;
+    color: #495057 !important;
+    padding-left: 12px !important;
+}
+
+/* Correct the dropdown arrow positioning */
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 36px !important;
+}
+.color-mask-label {
+    display: block;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+/* Hide the default browser checkbox */
+.color-mask-input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Default card style */
+.color-card {
+    height: 50px;
+    border: 2px solid rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Green outline when checked */
+.color-mask-input:checked+.color-card {
+    border: 2px solid #28a745 !important;
+    box-shadow: 0 0 6px rgba(40, 167, 69, 0.4);
+}
+.selectedProductForOrder{
+    background: #408872;
+    padding: 10px;
+    color: #fff;
+    border-radius: 5px;
+}
+.selectedProductForOrder .item-qty{ background: transparent; color: #fff;}
+.addtforOrder{ 
+    padding-left: 10px;
+    background-color: #ebfcf4;
+    color: #000;
+    cursor:pointer;
+    margin: 5px 0;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 5px
+}
+
+
+.multiAddressBoxs label {
+    width: 100%;
+}
+
+.multiAddressBoxs .card-input-element {
+    display: none;
+}
+
+.multiAddressBoxs .card-input {
+    margin: 10px;
+    padding: 0px;
+}
+
+.multiAddressBoxs .card-input:hover {
+    cursor: pointer;
+}
+
+.multiAddressBoxs .card-input-element:checked+.card-input {
+    box-shadow: 0 0 1px 1px #2ecc71;
+}
+.multiAddressBoxs .card-input{ max-width: 100%;}
+.multiAddressBoxs .checked{ background: #47d647;}
+.addressOption .card-tools{
+    background: #fff;
+        padding: 5px;
+        border-radius: 25px;
+        height: 30px;
+        width: 30px;
+        margin: 0 auto;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
